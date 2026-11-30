@@ -1,9 +1,12 @@
 # Git Lesso
+
 ## The lesson is offered by Telusko
 
-* To use git, you need to issue 'git init'
-* Initializing a directory with branch name "main" --> git init -b main
-* To stage files --> git add FirstCode.txt, Notes.md
-* To know all commits --> git log
+- To use git, you need to issue 'git init'
+- Initializing a directory with branch name "main" --> git init -b main
+- To stage files --> git add FirstCode.txt, Notes.md
+- To know all commits --> git log
 
 How many times can I commit = "Commit early, commit often."
+
+- git is gonna issue a ticket(40 characters long) for each commit
