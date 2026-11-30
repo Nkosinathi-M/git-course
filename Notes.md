@@ -10,3 +10,4 @@
 How many times can I commit = "Commit early, commit often."
 
 - git is gonna issue a ticket(40 characters long) for each commit
+- To skip a staging area to commit --> git commit -a -m "My third commit-skipping stage area"
